@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.2.2
+sympy==1.12
+
+# Visualization / utils
+matplotlib==3.8.3
+tqdm==4.66.5
+
+# Video / CV
+opencv-python==4.10.0.84
+scenedetect==0.6.4
+
+# Machine Learning / GPU
+# torch==2.1.2+cu121
+# torchvision==0.16.2+cu121
+# torchaudio==2.1.2+cu121
+catboost==1.2.3
+
